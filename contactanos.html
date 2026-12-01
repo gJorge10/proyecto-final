@@ -1,0 +1,182 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Hotel Brisa Real - Contáctanos</title>
+    <link href="css/contactanos.css" rel="stylesheet" type="text/css" />
+  </head>
+
+  <body>
+    <!-- Contenedor principal -->
+    <div class="contenedor">
+      <!-- Encabezado y menú de navegación -->
+      <header>
+        <div class="encabezado-principal">
+          <h1 class="titulo">HOTEL BRISA REAL</h1>
+        </div>
+
+        <nav class="menu-navegacion">
+          <ul>
+            <li><a href="index.html">INICIO</a></li>
+            <li><a href="quienes-somos.html">QUIÉNES SOMOS</a></li>
+            <li><a href="servicios.html">SERVICIOS</a></li>
+            <li><a href="contactanos.html" class="activo">CONTÁCTANOS</a></li>
+          </ul>
+        </nav>
+      </header>
+
+      <!-- Cuerpo principal: información de contacto y formulario -->
+      <main class="contenido">
+        <div class="introduccion">
+          <h2>CONTÁCTANOS</h2>
+          <p>
+            ¿Tienes dudas sobre reservaciones, tarifas o eventos especiales?
+            Llena el siguiente formulario y nuestro equipo se pondrá en contacto
+            contigo a la brevedad.
+          </p>
+        </div>
+
+        <section class="seccion-contacto">
+          <!-- Columna izquierda: datos del hotel -->
+          <aside class="datos-contacto">
+            <h3>INFORMACIÓN DIRECTA</h3>
+            <p>
+              <strong>Dirección:</strong><br />
+              Av. Paseo de la Brisa #450, Zona Hotelera, C.P. 58000.
+            </p>
+            <p>
+              <strong>Teléfono:</strong><br />
+              (443) 555-0194
+            </p>
+            <p>
+              <strong>Correo electrónico:</strong><br />
+              reservaciones@hotelbrisareal.com
+            </p>
+            <p>
+              <strong>Horario de recepción:</strong><br />
+              Abierto las 24 horas, los 365 días del año.
+            </p>
+          </aside>
+
+          <!-- Columna derecha: formulario -->
+          <div class="caja-formulario">
+            <h3 class="titulo-formulario">SOLICITUD DE SERVICIO</h3>
+
+            <form
+              action="#"
+              method="get"
+              class="formulario-contacto"
+              onsubmit="
+                alert('¡Gracias! Tu solicitud ha sido enviada correctamente.');
+                return false;
+              "
+            >
+              <!-- Nombre del cliente -->
+              <div class="campo">
+                <label for="nombre">Nombre del cliente:</label>
+                <input
+                  type="text"
+                  id="nombre"
+                  name="nombre"
+                  placeholder="Escribe tu nombre completo"
+                  required
+                />
+              </div>
+
+              <!-- Celular -->
+              <div class="campo">
+                <label for="celular">Celular:</label>
+                <input
+                  type="tel"
+                  id="celular"
+                  name="celular"
+                  placeholder="10 dígitos"
+                  required
+                />
+              </div>
+
+              <!-- Mail -->
+              <div class="campo">
+                <label for="mail">Mail:</label>
+                <input
+                  type="email"
+                  id="mail"
+                  name="mail"
+                  placeholder="ejemplo@correo.com"
+                  required
+                />
+              </div>
+
+              <!-- Tipo de servicio o producto -->
+              <div class="campo">
+                <label for="servicio">Tipo de servicio o producto:</label>
+                <select id="servicio" name="servicio" required>
+                  <option value="">Selecciona una opción...</option>
+                  <option value="estandar">Habitación Estándar</option>
+                  <option value="familiar">Habitación Doble Familiar</option>
+                  <option value="ejecutiva">Suite Ejecutiva</option>
+                  <option value="presidencial">Suite Presidencial</option>
+                  <option value="spa">Paquete Spa y Relajación</option>
+                  <option value="eventos">Salón para Eventos</option>
+                </select>
+              </div>
+
+              <!-- Cantidad -->
+              <div class="campo">
+                <label for="cantidad">Cantidad:</label>
+                <input
+                  type="number"
+                  id="cantidad"
+                  name="cantidad"
+                  min="1"
+                  max="20"
+                  value="1"
+                  required
+                />
+              </div>
+
+              <!-- Forma de pago -->
+              <div class="campo">
+                <label>Forma de pago:</label>
+                <div class="grupo-opciones">
+                  <label>
+                    <input
+                      type="radio"
+                      name="forma_pago"
+                      value="tarjeta"
+                      required
+                    />
+                    Tarjeta
+                  </label>
+                  <label>
+                    <input type="radio" name="forma_pago" value="deposito" />
+                    Depósito
+                  </label>
+                  <label>
+                    <input type="radio" name="forma_pago" value="oxxo" />
+                    Pago en Oxxo
+                  </label>
+                </div>
+              </div>
+
+              <!-- Botones de envío y borrado -->
+              <div class="grupo-botones">
+                <button type="submit" class="boton-enviar">Enviar</button>
+                <button type="reset" class="boton-borrar">Borrar</button>
+              </div>
+            </form>
+          </div>
+        </section>
+      </main>
+
+      <footer class="pie-pagina">
+        <div class="derechos">
+          &copy;2026 - <strong>HOTEL BRISA REAL</strong><br />
+          Desarrollado por: Jorge Orey Gonzalez Guitierrez | Sofia Adame Morales
+          | Karina Viridiana Ornelas Mireles
+        </div>
+      </footer>
+    </div>
+  </body>
+</html>

@@ -1,0 +1,261 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Hotel Brisa Real - Servicios</title>
+    <link href="css/servicios.css" rel="stylesheet" type="text/css" />
+  </head>
+
+  <body>
+    <!-- Contenedor principal -->
+    <div class="contenedor">
+      <!-- Encabezado y menú de navegación -->
+      <header>
+        <div class="encabezado-principal">
+          <h1 class="titulo">HOTEL BRISA REAL</h1>
+        </div>
+
+        <nav class="menu-navegacion">
+          <ul>
+            <li><a href="index.html">INICIO</a></li>
+            <li><a href="quienes-somos.html">QUIÉNES SOMOS</a></li>
+            <li><a href="servicios.html" class="activo">SERVICIOS</a></li>
+            <li><a href="contactanos.html">CONTÁCTANOS</a></li>
+          </ul>
+        </nav>
+      </header>
+
+      <!-- Cuerpo principal: catálogo de 6 servicios -->
+      <main class="contenido">
+        <div class="introduccion">
+          <h2>NUESTROS SERVICIOS Y HABITACIONES</h2>
+          <p>
+            Conoce las opciones de hospedaje y bienestar que ofrecemos. Pasa el
+            cursor sobre cada imagen para ver una vista alternativa del
+            servicio.
+          </p>
+        </div>
+
+        <!-- Tabla sin bordes con efecto hover e imágenes de sustitución -->
+        <table class="tabla-servicios">
+          <thead>
+            <tr>
+              <th>Imagen</th>
+              <th>Servicio</th>
+              <th>Descripción</th>
+              <th>Precio</th>
+            </tr>
+          </thead>
+
+          <tbody>
+            <!-- Servicio 1 -->
+            <tr>
+              <td>
+                <div class="caja-imagen">
+                  <img
+                    src="img/servicios/habitacion-estandar.jpg"
+                    alt="Habitación Estándar"
+                    class="imagen-principal"
+                    onerror="
+                      this.onerror = null;
+                      this.src =
+                        'img/servicios/respaldo/habitacion-estandar.jpg';
+                    "
+                  />
+                  <img
+                    src="img/servicios/habitacion-estandar-2.jpg"
+                    alt="Detalle de Habitación Estándar"
+                    class="imagen-alterna"
+                    onerror="
+                      this.onerror = null;
+                      this.src =
+                        'img/servicios/respaldo/habitacion-estandar-2.jpg';
+                    "
+                  />
+                </div>
+              </td>
+              <td class="nombre-servicio">Habitación Estándar</td>
+              <td>
+                Cama Queen Size, aire acondicionado, televisión inteligente,
+                Wi-Fi de alta velocidad y desayuno continental incluido.
+              </td>
+              <td class="precio">$1,450 MXN<br /><span>por noche</span></td>
+            </tr>
+
+            <!-- Servicio 2 -->
+            <tr>
+              <td>
+                <div class="caja-imagen">
+                  <img
+                    src="img/servicios/habitacion-doble.jpg"
+                    alt="Habitación Doble Familiar"
+                    class="imagen-principal"
+                    onerror="
+                      this.onerror = null;
+                      this.src = 'img/servicios/respaldo/habitacion-doble.jpg';
+                    "
+                  />
+                  <img
+                    src="img/servicios/habitacion-doble-2.jpg"
+                    alt="Área de descanso Habitación Familiar"
+                    class="imagen-alterna"
+                    onerror="
+                      this.onerror = null;
+                      this.src =
+                        'img/servicios/respaldo/habitacion-doble-2.jpg';
+                    "
+                  />
+                </div>
+              </td>
+              <td class="nombre-servicio">Habitación Doble Familiar</td>
+              <td>
+                Dos camas matrimoniales, espacio amplio para hasta 4 personas,
+                frigobar, caja fuerte y acceso ilimitado a la alberca.
+              </td>
+              <td class="precio">$2,100 MXN<br /><span>por noche</span></td>
+            </tr>
+
+            <!-- Servicio 3 -->
+            <tr>
+              <td>
+                <div class="caja-imagen">
+                  <img
+                    src="img/servicios/suite-ejecutiva.jpg"
+                    alt="Suite Ejecutiva"
+                    class="imagen-principal"
+                    onerror="
+                      this.onerror = null;
+                      this.src = 'img/servicios/respaldo/suite-ejecutiva.jpg';
+                    "
+                  />
+                  <img
+                    src="img/servicios/suite-ejecutiva-2.jpg"
+                    alt="Escritorio y sala de Suite Ejecutiva"
+                    class="imagen-alterna"
+                    onerror="
+                      this.onerror = null;
+                      this.src = 'img/servicios/respaldo/suite-ejecutiva-2.jpg';
+                    "
+                  />
+                </div>
+              </td>
+              <td class="nombre-servicio">Suite Ejecutiva</td>
+              <td>
+                Cama King Size, sala privada con escritorio de trabajo, cafetera
+                gourmet, vista panorámica y servicio a la habitación 24 horas.
+              </td>
+              <td class="precio">$2,950 MXN<br /><span>por noche</span></td>
+            </tr>
+
+            <!-- Servicio 4 -->
+            <tr>
+              <td>
+                <div class="caja-imagen">
+                  <img
+                    src="img/servicios/suite-presidencial.jpg"
+                    alt="Suite Presidencial"
+                    class="imagen-principal"
+                    onerror="
+                      this.onerror = null;
+                      this.src =
+                        'img/servicios/respaldo/suite-presidencial.jpg';
+                    "
+                  />
+                  <img
+                    src="img/servicios/suite-presidencial-2.jpg"
+                    alt="Terraza y jacuzzi de Suite Presidencial"
+                    class="imagen-alterna"
+                    onerror="
+                      this.onerror = null;
+                      this.src =
+                        'img/servicios/respaldo/suite-presidencial-2.jpg';
+                    "
+                  />
+                </div>
+              </td>
+              <td class="nombre-servicio">Suite Presidencial</td>
+              <td>
+                Estancia de lujo con terraza privada, jacuzzi, sala de estar,
+                comedor, bar personal y traslado incluido al aeropuerto.
+              </td>
+              <td class="precio">$4,500 MXN<br /><span>por noche</span></td>
+            </tr>
+
+            <!-- Servicio 5 -->
+            <tr>
+              <td>
+                <div class="caja-imagen">
+                  <img
+                    src="img/servicios/paquete-spa.jpg"
+                    alt="Paquete Spa y Relajación"
+                    class="imagen-principal"
+                    onerror="
+                      this.onerror = null;
+                      this.src = 'img/servicios/respaldo/paquete-spa.jpg';
+                    "
+                  />
+                  <img
+                    src="img/servicios/paquete-spa-2.jpg"
+                    alt="Cabina de masaje y aromaterapia"
+                    class="imagen-alterna"
+                    onerror="
+                      this.onerror = null;
+                      this.src = 'img/servicios/respaldo/paquete-spa-2.jpg';
+                    "
+                  />
+                </div>
+              </td>
+              <td class="nombre-servicio">Paquete Spa y Relajación</td>
+              <td>
+                Sesión de 90 minutos que incluye masaje relajante con
+                aromaterapia, baño de vapor, mascarilla facial y té artesanal.
+              </td>
+              <td class="precio">$1,200 MXN<br /><span>por sesión</span></td>
+            </tr>
+
+            <!-- Servicio 6 -->
+            <tr>
+              <td>
+                <div class="caja-imagen">
+                  <img
+                    src="img/servicios/salon-eventos.jpg"
+                    alt="Salón para Eventos"
+                    class="imagen-principal"
+                    onerror="
+                      this.onerror = null;
+                      this.src = 'img/servicios/respaldo/salon-eventos.jpg';
+                    "
+                  />
+                  <img
+                    src="img/servicios/salon-eventos-2.jpg"
+                    alt="Montaje de banquete en Salón para Eventos"
+                    class="imagen-alterna"
+                    onerror="
+                      this.onerror = null;
+                      this.src = 'img/servicios/respaldo/salon-eventos-2.jpg';
+                    "
+                  />
+                </div>
+              </td>
+              <td class="nombre-servicio">Salón para Eventos</td>
+              <td>
+                Espacio climatizado con capacidad para 150 personas, equipo de
+                audio y proyección, mobiliario elegante y personal de apoyo.
+              </td>
+              <td class="precio">$8,500 MXN<br /><span>por evento</span></td>
+            </tr>
+          </tbody>
+        </table>
+      </main>
+
+      <footer class="pie-pagina">
+        <div class="derechos">
+          &copy;2026 - <strong>HOTEL BRISA REAL</strong><br />
+          Desarrollado por: Jorge Orey Gonzalez Guitierrez | Sofia Adame Morales
+          | Karina Viridiana Ornelas Mireles
+        </div>
+      </footer>
+    </div>
+  </body>
+</html>
